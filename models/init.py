@@ -8,7 +8,7 @@ for the agricultural prediction system.
 from .prediction_models import PredictionModels
 
 __version__ = "1.0.0"
-__author__ = "AgriPredict Team"
+__author__ = "Somanshu Kumar Jha"
 
 # Model metadata
 MODEL_INFO = {
